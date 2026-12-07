@@ -1,0 +1,23 @@
+# 数据与权重：体积大，按 README 用 fetch_raw.py + prep_data.py 重建，不进仓库
+raw/
+data/
+ckpt/
+figs/
+*.npz
+*.pt
+*.pth
+*.part
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 构建中间产物与临时文件
+.brief-build.docx
+ops-*.json
+*.log
+.DS_Store
+Thumbs.db
